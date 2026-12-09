@@ -142,7 +142,6 @@ export default function AppointmentForm() {
           <PillButton type="submit">Book on WhatsApp</PillButton>
         </div>
       </form>
-
     </div>
   );
 }

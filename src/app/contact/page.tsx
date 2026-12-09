@@ -15,7 +15,6 @@ export default function ContactPage() {
     <main>
       <Navbar />
       <ContactSection />
-      <CTA title={contact.cta.title} text={contact.cta.text} button={contact.cta.button} href={WHATSAPP} />
       <Footer />
     </main>
   );

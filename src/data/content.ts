@@ -80,11 +80,11 @@ export const contact = {
   ],
   formTitle: "Book an appointment.",
   success: "Thank you for reaching out. The Riddhi Clinic team will confirm your appointment using the details you provided.",
-  cta: {
-    title: "Not sure where to begin?",
-    text: "Start with a short introductory call. We\u2019ll use the conversation to understand your situation and suggest a useful next step.",
-    button: "Book a Consultation",
-  },
+  
+  mapSrc:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3741.5245104105506!2d72.96492107447679!3d20.319939411747907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be0cc3e77eb52f5%3A0x32dba6565c367725!2sRiddhi%20homeopathy%20clinic%20dadra!5e0!3m2!1sen!2sin!4v1796803848297!5m2!1sen!2sin",
+
+  
 };
 
 // Structure from the Framer About page. The original copy is consulting-template text, so the wording is adapted for the clinic.
