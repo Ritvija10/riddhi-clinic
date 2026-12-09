@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import ContactSection from "@/components/ContactSection";
-import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
-import { contact, WHATSAPP } from "@/data/content";
 
 export const metadata: Metadata = {
   title: "Contact — Riddhi Clinic",

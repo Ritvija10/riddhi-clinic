@@ -6,6 +6,7 @@ import { MAX_DAYS_AHEAD, addDays, longDate, shortDate, todayInTz } from "@/lib/d
 import PillButton from "./PillButton";
 import { fadeUp, stagger } from "./Reveal";
 
+
 const ease = [0.22, 1, 0.36, 1] as const;
 
 type Values = { firstName: string; lastName: string; email: string; age: string; date: string };
@@ -119,22 +120,22 @@ export default function AppointmentForm() {
           viewport={{ once: true, margin: "-60px" }}
         >
           <Field id="firstName" label="First name*" error={errors.firstName}>
-            <input id="firstName" placeholder="Enter first name" value={values.firstName} onChange={set("firstName")} />
+            <input id="firstName" placeholder="Enter first name" value={values.firstName} onChange={set("firstName")}suppressHydrationWarning />
           </Field>
           <Field id="lastName" label="Last name*" error={errors.lastName}>
-            <input id="lastName" placeholder="Enter last name" value={values.lastName} onChange={set("lastName")} />
+            <input id="lastName" placeholder="Enter last name" value={values.lastName} onChange={set("lastName")} suppressHydrationWarning/>
           </Field>
           <Field id="email" label="Email*" error={errors.email} full>
-            <input id="email" type="email" placeholder="Enter email" value={values.email} onChange={set("email")} />
+            <input id="email" type="email" placeholder="Enter email" value={values.email} onChange={set("email")} suppressHydrationWarning />
           </Field>
           <Field id="age" label="Age*" error={errors.age}>
-            <input id="age" type="number" inputMode="numeric" min={1} max={120} placeholder="Enter age" value={values.age} onChange={set("age")} />
+            <input id="age" type="number" inputMode="numeric" min={1} max={120} placeholder="Enter age" value={values.age} onChange={set("age")} suppressHydrationWarning />
           </Field>
           <Field
             id="date" label="Appointment date*" error={errors.date}
             hint={range ? `Available ${shortDate(range.min)} – ${shortDate(range.max)}` : undefined}
           >
-            <input id="date" type="date" min={range?.min} max={range?.max} value={values.date} placeholder="Select date" onChange={set("date")} />
+            <input id="date" type="date" min={range?.min} max={range?.max} value={values.date} placeholder="Select date" onChange={set("date")} suppressHydrationWarning />
           </Field>
         </motion.div>
 
